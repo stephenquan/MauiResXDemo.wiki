@@ -74,3 +74,25 @@ We can localize a .NET MAUI 9 application with
 ![image](https://github.com/user-attachments/assets/2569fa79-95d9-4411-87a5-3a6fdbcd93f0)
 
  - 3.13 Check that the app still builds and runs
+
+# 4 Add French, German, and Chinese (simplified) languages
+
+ - 4.1 Open Tools > ResX Manager
+
+![image](https://github.com/user-attachments/assets/65620a52-9801-4c68-8a47-88577002470f)
+
+ - 4.2 Set the new language to "fr" for French
+
+![image](https://github.com/user-attachments/assets/8e90508f-08c6-4802-b734-eb05cd816acb)
+
+ - 4.3 Repeat with "de" for German and "zh-Hans" for Chinese (simplified)
+
+ - 4.4 Populate "fr", "de" and "zh-Hans" with pseudo strings as per the following pattern:
+
+| Key           | Neutral              | French (fr)             | German [de]              | Chinese [zh-Hans]        |
+| ------------- | -------------------- | ----------------------- | ------------------------ | ------------------------ |
+| BTN_CLICK_ME  | Click me             | Cliquez sur moi         | Klicke mich              | 点我                     |
+| LBL_HELLO     | Hello, World!        | Bonjour le monde!       | Hallo, Welt!             | 你好，世界！              |
+| TITLE_HOME    | Home                 | Accueil                 | Startseite               | 首页                     |
+| LBL_WELCOME   | Welcome to .NET MAUI | Bienvenue sur .NET MAUI | Willkommen bei .NET MAUI | 欢迎使用 .NET MAUI       |
+
