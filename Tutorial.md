@@ -162,3 +162,91 @@ To: `"{Binding LBL_HELLO, x:DataType=resx:AppStringsObj, Source={x:Static resx:A
  - 5.10 Test the language switcher
 
 ![MauiResXDemo](https://github.com/user-attachments/assets/7422f94e-4f19-4e4c-ad8e-aac1a7e222e5)
+
+# 6 Adding localization in the code-behind
+
+ - 6.1 Change the CounterBtn.Text assignment to prepare it for localization
+
+```c#
+	private void OnCounterClicked(object sender, EventArgs e)
+	{
+		count++;
+		/*
+		if (count == 1)
+			CounterBtn.Text = $"Clicked {count} time";
+		else
+			CounterBtn.Text = $"Clicked {count} times";
+		*/
+		CounterBtn.Text = string.Format("Clicked {0} times", count);
+		SemanticScreenReader.Announce(CounterBtn.Text);
+	}
+```
+
+ - 6.2 Right-click on "Clicked {0} times" and select "Move to Resource"
+
+![image](https://github.com/user-attachments/assets/394334ad-439b-4249-baa3-ce5aa6005b3f)
+
+ - 6.3 Name the resource Key BTN_CLICKED_N_TIMES
+
+![image](https://github.com/user-attachments/assets/fbefa625-7b95-4d26-8873-17a0170bf11e)
+
+ - 6.4 Tidy-up the code-behind
+
+```c#
+	private void OnCounterClicked(object sender, EventArgs e)
+	{
+		count++;
+		/*
+		if (count == 1)
+			CounterBtn.Text = $"Clicked {count} time";
+		else
+			CounterBtn.Text = $"Clicked {count} times";
+		*/
+		CounterBtn.Text = string.Format(AppStrings.BTN_CLICKED_N_TIMES, count);
+		SemanticScreenReader.Announce(CounterBtn.Text);
+	}
+```
+
+ - 6.5 Supply strings for French, German, and simplified Chinese
+
+| Key                 | Neutral           | French          | German           | Chinese     |
+| ------------------- | ----------------- | --------------- | ---------------- | ----------- |
+| BTN_CLICKED_N_TIMES | Clicked {0} times | Cliqué {0} fois | {0} Mal geklickt | 点击了{0} 次 |
+
+ - 6.6 Test the click counter and the language switch and observe the lag
+
+ - 6.7 Change to use a MultiBinding and a StringFormatConverter
+
+```c#
+		/*
+		CounterBtn.Text = string.Format(AppStrings.BTN_CLICKED_N_TIMES, count);
+		*/
+
+		CounterBtn.SetBinding(
+			Button.TextProperty,
+			new MultiBinding
+			{
+				Bindings =
+				{
+					new Binding("BTN_CLICKED_N_TIMES", source: AppStrings.Instance),
+					new Binding(".", source: count)
+				},
+				Converter = new StringFormatConverter(),
+			});
+```
+
+ - 6.8 Change again to use compiled-bindings:
+
+```c#
+		CounterBtn.SetBinding(
+			Button.TextProperty,
+			new MultiBinding
+			{
+				Bindings =
+				{
+					BindingBase.Create<AppStringsObj, string>(static t => t.BTN_CLICKED_N_TIMES, mode: BindingMode.OneWay, source: AppStrings.Instance),
+					BindingBase.Create<int, int>(static t => t, mode: BindingMode.OneWay, source: count),
+				},
+				Converter = new StringFormatConverter(),
+			});
+```
