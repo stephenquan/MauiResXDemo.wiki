@@ -96,3 +96,18 @@ We can localize a .NET MAUI 9 application with
 | TITLE_HOME    | Home                 | Accueil                 | Startseite               | 首页                     |
 | LBL_WELCOME   | Welcome to .NET MAUI | Bienvenue sur .NET MAUI | Willkommen bei .NET MAUI | 欢迎使用 .NET MAUI       |
 
+ - 4.5 Set CultureInfo.CurrentUICulture to French, German and Chinese (simplified) respectively and test that you can see the app in the corresponding language
+
+```c#
+	public MainPage()
+	{
+		CultureInfo.CurrentUICulture = new CultureInfo("fr-FR");
+		//CultureInfo.CurrentUICulture = new CultureInfo("de-DE");
+		//CultureInfo.CurrentUICulture = new CultureInfo("zh-CN");
+		InitializeComponent();
+	}
+```
+
+![image](https://github.com/user-attachments/assets/2ec3d42d-bf86-4b73-8dc7-06ca01451cca)
+
+# 5 Change the built-in ResXCodeFileGenerator with a customize template and runtime language switching with MVVM
