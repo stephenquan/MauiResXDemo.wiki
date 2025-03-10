@@ -122,7 +122,7 @@ public MainPage()
 
 ![image](https://github.com/user-attachments/assets/da15f0ee-e15e-43ac-9fa4-e775afb8a11f)
 
- - 5.4 Scroll to the top of Solution Explorer and open Resources.Designer.t4 and the entire file (see WIKI)
+ - 5.4 Scroll to the top of Solution Explorer and open Resources.Designer.t4 and the entire file (see https://github.com/stephenquan/MauiResXDemo/blob/main/Resources.Designer.t4)
 
 ![image](https://github.com/user-attachments/assets/1df076b5-738b-4d25-99fa-c025cfa29521)
 
@@ -251,3 +251,7 @@ CounterBtn.SetBinding(
 		Converter = new StringFormatConverter(),
 	});
 ```
+
+# 7 Example project
+
+See https://github.com/stephenquan/MauiResXDemo for a completed project.
