@@ -45,6 +45,18 @@ We can localize a .NET MAUI 9 application with
 
 ![image](https://github.com/user-attachments/assets/9486e5e2-447f-4da3-a704-b90cb6dc64cc)
 
+ - 3.6 Go to MainPage.xaml and right click on "Hello, World!" and select "Move to Resource" (ensure AppStrings.resx isn't opened)
 
+![image](https://github.com/user-attachments/assets/4f70a6b8-633f-4a86-812a-414b06d12729)
 
- - 
+ - 3.7 Make sure it's going to the AppStrings resource and change the Key name to LBL_HELLO
+
+![image](https://github.com/user-attachments/assets/678ced52-9cfb-449c-b207-4c4d024b2260)
+
+ - 3.8 Repeat for the "Welcome to .NET Multi-platform App UI" string giving it a Key name of LBL_WELCOME
+
+![image](https://github.com/user-attachments/assets/4e986cb0-ecc2-4180-833f-dadf01d96191)
+
+ - 3.9 Repeat for "Click me" string giving it a Key name of BTN_CLICK_ME
+
+![image](https://github.com/user-attachments/assets/9132624d-0926-41f5-a9e6-cb31277d5617)
