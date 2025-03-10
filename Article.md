@@ -51,7 +51,7 @@ public class AppStringsObj : INotifyPropertyChanged
 
 # Tutorial
 
-I have created a [Tutorial](Tutorial} which walks you through installing the ResXManager to swapping out and customizing the .resx Code Generator.
+I have created a [Tutorial](Tutorial) which walks you through installing the ResXManager to swapping out and customizing the .resx Code Generator.
 
 # References
  - Tom Englert (Mar 3, 2025), "ResXResourceManager v1.90 on GitHub", https://github.com/dotnet/ResXResourceManager
