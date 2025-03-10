@@ -69,4 +69,8 @@ We can localize a .NET MAUI 9 application with
 
 ![image](https://github.com/user-attachments/assets/860e52fc-1a65-4b26-91fc-f97d015dc215)
 
- - 3.12 Save and make sure the app still builds and runs
+ - 3.12 Add a new XAML namespace "xmlns:resx" and set it to the "Resources.Strings" subfolder and change all "properties:AppStrings" with "resx:AppStrings"
+
+![image](https://github.com/user-attachments/assets/2569fa79-95d9-4411-87a5-3a6fdbcd93f0)
+
+ - 3.13 Check that the app still builds and runs
