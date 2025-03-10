@@ -22,3 +22,5 @@ We can localize a .NET MAUI 9 application with
 ![image](https://github.com/user-attachments/assets/56522cc7-2dea-4a0f-a587-0b713382f613)
 
  - 2.4 Restart Microsoft Visual Studio and check that ResX Manager is in the tools menu
+
+![image](https://github.com/user-attachments/assets/31dffc2b-6fef-4153-b2ca-cb8d311f9630)
