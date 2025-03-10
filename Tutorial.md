@@ -9,7 +9,7 @@ We can localize a .NET MAUI 9 application with
 
 # 2 Install the ResXManager extension
 
- - 2.1 Extensions > Manage Extensions
+ - 2.1 Start Microsoft Visual Studio and open the Extensions > Manage Extensions menu
 
 ![image](https://github.com/user-attachments/assets/0bd39202-6ca7-4325-bf49-2435e9dab45f)
 
@@ -20,3 +20,5 @@ We can localize a .NET MAUI 9 application with
  - 2.3 Close Microsoft Visual Studio and the ResXManager installation will start
 
 ![image](https://github.com/user-attachments/assets/56522cc7-2dea-4a0f-a587-0b713382f613)
+
+ - 2.4 Restart Microsoft Visual Studio and check that ResX Manager is in the tools menu
