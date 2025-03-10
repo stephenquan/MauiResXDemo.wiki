@@ -9,5 +9,6 @@ We can localize a .NET MAUI 9 application with
 
 # Install the ResXManager extension
 
+![image](https://github.com/user-attachments/assets/0bd39202-6ca7-4325-bf49-2435e9dab45f)
 
  
