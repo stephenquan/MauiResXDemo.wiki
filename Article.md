@@ -6,8 +6,9 @@ The [ResXManager](https://github.com/dotnet/ResXResourceManager) by Tom Englert 
 
 The following example demonstrates two implementations of a .resx .Designer.cs file. The first version represents the built-in implementation, where all properties are static and no change notifications are provided. The second version includes an object that implements INotifyPropertyChanged and an Invalidate() method, which can be used to signal changes in localized strings while the app is running.
 
+Here's a representation of the build-in Visual Studio .Designer.cs file:
+
 ```c#
-// From the built-in Visual Studio .designer.cs file
 public class AppStrings
 {
     public static ResourceManager ResourceManager { get; }
@@ -18,8 +19,9 @@ public class AppStrings
 }
 ```
 
+Here's a representation of a customized .Designer.cs file with the INotifyPropertyChanged interface:
+
 ```c#
-// From a customized Visual Studio .designer.cs file
 public static class AppStrings
 {
     public static Instance AppStringsObj { get; } = new AppStringsObj();
