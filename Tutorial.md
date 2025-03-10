@@ -160,3 +160,5 @@ To: `"{Binding LBL_HELLO, x:DataType=resx:AppStringsObj, Source={x:Static resx:A
 ```
 
  - 5.10 Test the language switcher
+
+![MauiResXDemo](https://github.com/user-attachments/assets/7422f94e-4f19-4e4c-ad8e-aac1a7e222e5)
