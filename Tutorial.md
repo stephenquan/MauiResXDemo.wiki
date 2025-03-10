@@ -111,3 +111,52 @@ We can localize a .NET MAUI 9 application with
 ![image](https://github.com/user-attachments/assets/2ec3d42d-bf86-4b73-8dc7-06ca01451cca)
 
 # 5 Enable runtime language switching
+
+ - 5.1 Tools > ResX Manager
+
+ - 5.2 Right-click on "Resources\Strings\AppStrings" change the "Code Generator" to "Text template"
+
+![image](https://github.com/user-attachments/assets/37098885-755e-45f6-b9f8-bfd68f003745)
+
+ - 5.3 Go to Solution Explorer and check that you have the `AppStrings.Designer.tt` file
+
+![image](https://github.com/user-attachments/assets/da15f0ee-e15e-43ac-9fa4-e775afb8a11f)
+
+ - 5.4 Scroll to the top of Solution Explorer and open Resources.Designer.t4 and the entire file (see WIKI)
+
+![image](https://github.com/user-attachments/assets/1df076b5-738b-4d25-99fa-c025cfa29521)
+
+ - 5.5 Scroll back down to AppStrings.Designer.tt and right-click and select "Run Custom Tool"
+
+![image](https://github.com/user-attachments/assets/c951c8b7-2e0d-4d70-a1df-287da0c95fc4)
+
+ - 5.6 Change the LBL_HELLO `x:Static` reference with a Binding, e.g.
+
+From: `{x:Static resx:AppStrings.LBL_HELLO}`
+To: `"{Binding LBL_HELLO, x:DataType=resx:AppStringsObj, Source={x:Static resx:AppStrings.Instance}}"`
+
+ - 5.7 Repeat for LBL_WELCOME, BTN_CLICK_ME and TITLE_HOME
+
+ - 5.8 Implement a simple language switch in XAML
+
+```xaml
+ <HorizontalStackLayout HorizontalOptions="Center" Spacing="25">
+     <Button Clicked="OnLanguageClicked" Text="en-US" />
+     <Button Clicked="OnLanguageClicked" Text="fr-FR" />
+     <Button Clicked="OnLanguageClicked" Text="de-DE" />
+     <Button Clicked="OnLanguageClicked" Text="zh-CN" />
+ </HorizontalStackLayout>
+```
+
+ - 5.9 Implement the OnLanguageClicked code-behind
+
+```c#
+	private void OnLanguageClicked(object sender, EventArgs e)
+	{
+		Button btn = (Button)sender;
+		CultureInfo.CurrentUICulture = new CultureInfo(btn.Text);
+		AppStrings.Invalidate();
+	}
+```
+
+ - 5.10 Test the language switcher
