@@ -24,3 +24,27 @@ We can localize a .NET MAUI 9 application with
  - 2.4 Restart Microsoft Visual Studio and check that ResX Manager is in the tools menu
 
 ![image](https://github.com/user-attachments/assets/31dffc2b-6fef-4153-b2ca-cb8d311f9630)
+
+# 3 Create a new .NET MAUI application and enable ResXManager
+
+ - 3.1 Create a new .NET MAUI application
+
+![image](https://github.com/user-attachments/assets/fcfdd1c9-e131-455a-851e-e672b8800d2b)
+
+ - 3.2 In the Resources folder create a Strings subfolder
+
+![image](https://github.com/user-attachments/assets/c095672d-ec44-437a-95c2-1fba06a4989d)
+
+ - 3.3 In the Strings subfolder create an AppStrings.resx resource
+
+![image](https://github.com/user-attachments/assets/91a8033f-629a-47d0-b88c-37cea33c169f)
+
+ - 3.4 Close the AppStrings.resx window (release file locks)
+
+ - 3.5 Open Tools > ResX Manager and make sure AppStrings.resx is recognized (if not, use the Refresh icon)
+
+![image](https://github.com/user-attachments/assets/9486e5e2-447f-4da3-a704-b90cb6dc64cc)
+
+
+
+ - 
