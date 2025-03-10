@@ -56,5 +56,5 @@ I have created a [Tutorial](Tutorial} which walks you through installing the Res
 # References
  - Tom Englert (Mar 3, 2025), "ResXResourceManager v1.90 on GitHub", https://github.com/dotnet/ResXResourceManager
  - David Britch & Genevieve Warren (Nov 11, 2024), ".NET MAUI 9, Fundamentals, Localization", https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/localization?view=net-maui-9.0
- - Gerald Versluis (Jan 14, 2023), "Localization in .NET MAUI - Adding Multi-Language to Your Apps", https://www.youtube.com/@jfversluis
+ - Gerald Versluis (Jan 14, 2023), "Localization in .NET MAUI - Adding Multi-Language to Your Apps", https://www.youtube.com/watch?v=cf4sXULR7os
  - Johan Svensson (Feb 24, 2025), "LocalizationResourceManager.Maui v1.2.2", https://github.com/SirJohnK/LocalizationResourceManager.Maui
