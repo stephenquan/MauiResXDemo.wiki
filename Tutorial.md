@@ -110,4 +110,4 @@ We can localize a .NET MAUI 9 application with
 
 ![image](https://github.com/user-attachments/assets/2ec3d42d-bf86-4b73-8dc7-06ca01451cca)
 
-# 5 Change the built-in ResXCodeFileGenerator with a customize template and runtime language switching with MVVM
+# 5 Enable runtime language switching
