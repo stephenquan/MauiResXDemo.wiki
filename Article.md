@@ -1,6 +1,6 @@
 # The ResXManager
 
-The [ResXManager](https://github.com/dotnet/ResXResourceManager)by Tom Englert offers one of the best comprehensive Visual Studio extensions for handling localization. It has plenty of features, but, the most amazing feature is the ability to swap out the built-in ResXCodeFileGenerator with a Text template generator which means the .Designer.cs files you get during design time can have MVVM features in it that the default one does not.
+The [ResXManager](https://github.com/dotnet/ResXResourceManager) by Tom Englert offers one of the best comprehensive Visual Studio extensions for handling localization. It has plenty of features, but, the most amazing feature is the ability to swap out the built-in ResXCodeFileGenerator with a Text template generator which means the .Designer.cs files you get during design time can have MVVM features in it that the default one does not.
 
 # Changing the default .Designer.cs file
 
