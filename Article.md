@@ -54,6 +54,7 @@ public class AppStringsObj : INotifyPropertyChanged
 I have created a [Tutorial](Tutorial} which walks you through installing the ResXManager to swapping out and customizing the .resx Code Generator.
 
 # References
- - https://github.com/dotnet/ResXResourceManager
- - Gerald Versluis Localization in .NET MAUI - Adding Multi-Language to Your Apps - https://www.youtube.com/@jfversluis
- - https://github.com/SirJohnK/LocalizationResourceManager.Maui
+ - Tom Englert (Mar 3, 2025), "ResXResourceManager v1.90 on GitHub", https://github.com/dotnet/ResXResourceManager
+ - David Britch & Genevieve Warren (Nov 11, 2024), ".NET MAUI 9, Fundamentals, Localization", https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/localization?view=net-maui-9.0
+ - Gerald Versluis (Jan 14, 2023), "Localization in .NET MAUI - Adding Multi-Language to Your Apps", https://www.youtube.com/@jfversluis
+ - Johan Svensson (Feb 24, 2025), "LocalizationResourceManager.Maui v1.2.2", https://github.com/SirJohnK/LocalizationResourceManager.Maui
