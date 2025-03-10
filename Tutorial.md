@@ -2,10 +2,10 @@
 
 We can localize a .NET MAUI 9 application with
 
- - A localized strings that can change at runtime
+ - Localized strings that can change at runtime
  - Supports Intellisense and code completion so you get the correct strings
- - Make use of .NET MAUI 9 compiled-bindings for optimization and early detection of errors
- - Doesn't require a 3rd party NuGet package
+ - Make use of .NET MAUI 9 compiled bindings for optimization and early detection of errors
+ - Doesn't require a 3rd party NuGet package (however, it requires a 3rd party extension instead)
 
 # 2 Install the ResXManager extension
 
