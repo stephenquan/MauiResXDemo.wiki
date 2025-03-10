@@ -60,3 +60,13 @@ We can localize a .NET MAUI 9 application with
  - 3.9 Repeat for "Click me" string giving it a Key name of BTN_CLICK_ME
 
 ![image](https://github.com/user-attachments/assets/9132624d-0926-41f5-a9e6-cb31277d5617)
+
+ - 3.10 Give the ContentPage a Title of "Home"
+
+![image](https://github.com/user-attachments/assets/f9f2f3b3-71f3-4a1e-8955-43bb63757afd)
+
+ - 3.11 Right-click on "Home" and select "Move to Resource" and give it a Key name of TITLE_HOME
+
+![image](https://github.com/user-attachments/assets/860e52fc-1a65-4b26-91fc-f97d015dc215)
+
+ - 3.12 Save and make sure the app still builds and runs
