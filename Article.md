@@ -53,6 +53,12 @@ public class AppStringsObj : INotifyPropertyChanged
 
 I've created a [Tutorial](Tutorial) that guides you through installing ResXManager, swapping out the default .resx code generator, and customizing it.
 
+# Contact Me
+
+Feel free to leave me a comment either by:
+ - Creating a discussion in https://github.com/stephenquan/MauiResXDemo/discussions
+ - Raising an issue in https://github.com/stephenquan/MauiResXDemo/issues
+
 # References
  - Tom Englert (Mar 3, 2025), "ResXResourceManager v1.90 on GitHub", https://github.com/dotnet/ResXResourceManager
  - David Britch & Genevieve Warren (Nov 11, 2024), ".NET MAUI 9, Fundamentals, Localization", https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/localization?view=net-maui-9.0
