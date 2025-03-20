@@ -256,8 +256,6 @@ CounterBtn.SetBinding(
 
 See https://github.com/stephenquan/MauiResXDemo for a completed project.
 
-# Contact me
-
 # Contact Me
 
 Feel free to leave me a comment either by:
