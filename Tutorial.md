@@ -255,9 +255,3 @@ CounterBtn.SetBinding(
 # 7 Example project
 
 See https://github.com/stephenquan/MauiResXDemo for a completed project.
-
-# Contact Me
-
-Feel free to leave me a comment either by:
- - Creating a discussion in https://github.com/stephenquan/MauiResXDemo/discussions
- - Raising an issue in https://github.com/stephenquan/MauiResXDemo/issues
